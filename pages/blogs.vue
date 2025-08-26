@@ -5,10 +5,10 @@
       <div class="container-custom">
         <div class="text-center max-w-3xl mx-auto">
           <h1 class="text-4xl md:text-5xl font-bold mb-6">
-            Our Latest Insights
+            {{ $t('blog.hero.title') }}
           </h1>
           <p class="text-xl text-gray-300 mb-8">
-            Discover construction tips, industry trends, and project insights from our expert team
+            {{ $t('blog.hero.subtitle') }}
           </p>
         </div>
       </div>
@@ -24,14 +24,14 @@
         <!-- Content States -->
         <div v-if="pending" class="text-center py-12">
           <div class="inline-block animate-spin rounded-full h-12 w-12 border-b-2 border-accent-button"></div>
-          <p class="mt-4 text-gray-600">Loading articles from WordPress...</p>
+          <p class="mt-4 text-gray-600">{{ $t('blog.loading') }}</p>
         </div>
 
         <div v-else-if="error" class="text-center py-12">
           <div class="text-red-500 text-6xl mb-4">⚠️</div>
-          <h3 class="text-xl font-semibold text-gray-800 mb-2">Something went wrong</h3>
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">{{ $t('blog.error') }}</h3>
           <p class="text-gray-600 mb-4">{{ error.message }}</p>
-          <button @click="fetchData" class="btn-primary">Try Again</button>
+          <button @click="fetchData" class="btn-primary">{{ $t('blog.tryAgain') }}</button>
         </div>
 
         <div v-else-if="posts && posts.length > 0" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -76,7 +76,7 @@
                    class="inline-flex items-center text-accent-button hover:text-accent-button font-medium transition-colors duration-200"
                    @click="handleReadMore(post)"
                  >
-                   Read More
+                   {{ $t('blog.readMore') }}
                    <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
                    </svg>
@@ -88,8 +88,8 @@
         <!-- Empty State -->
         <div v-else class="text-center py-12">
           <div class="text-gray-400 text-6xl mb-4">📝</div>
-          <h3 class="text-xl font-semibold text-gray-800 mb-2">No articles found</h3>
-          <p class="text-gray-600">Check back later for new content!</p>
+          <h3 class="text-xl font-semibold text-gray-800 mb-2">{{ $t('blog.noArticles') }}</h3>
+          <p class="text-gray-600">{{ $t('blog.noArticlesDesc') }}</p>
         </div>
       </div>
     </section>

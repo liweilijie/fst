@@ -4,10 +4,10 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <h2 class="heading-lg text-brand-dark mb-6">
-          Built to Last. Designed to Inspire.
+          {{ $t('home.projects.title') }}
         </h2>
         <p class="text-body text-gray-600 max-w-3xl mx-auto">
-          From high-end homes to modern office spaces, each Brikly project is a reflection of quality, detail, and dedication.
+          {{ $t('home.projects.description') }}
         </p>
       </div>
 
@@ -68,8 +68,8 @@
 
       <!-- View All Button -->
       <div class="text-center">
-        <NuxtLink to="/projects" class="btn-primary text-lg px-8 py-4">
-          View All Projects
+        <NuxtLink :to="localePath('/projects')" class="btn-primary text-lg px-8 py-4">
+          {{ $t('home.projects.viewAll') }}
         </NuxtLink>
       </div>
     </div>
@@ -77,29 +77,34 @@
 </template>
 
 <script setup>
+// Get i18n composables
+const localePath = useLocalePath()
+
+const { t } = useI18n()
+
 const projects = [
   {
     id: 1,
-    title: 'Modern Downtown Office Complex',
-    description: 'A state-of-the-art commercial building featuring sustainable design and smart technology integration.',
-    tags: ['Commercial', 'Office', 'Modern'],
-    area: '25,000 sq ft',
+    title: t('home.projects.office.title'),
+    description: t('home.projects.office.description'),
+    tags: [t('home.projects.office.tags.commercial'), t('home.projects.office.tags.office'), t('home.projects.office.tags.modern')],
+    area: t('home.projects.office.area'),
     completion: '2024'
   },
   {
     id: 2,
-    title: 'Luxury Custom Home',
-    description: 'Elegant residential construction with premium finishes and energy-efficient systems.',
-    tags: ['Residential', 'Custom', 'Luxury'],
-    area: '4,200 sq ft',
+    title: t('home.projects.home.title'),
+    description: t('home.projects.home.description'),
+    tags: [t('home.projects.home.tags.residential'), t('home.projects.home.tags.custom'), t('home.projects.home.tags.luxury')],
+    area: t('home.projects.home.area'),
     completion: '2024'
   },
   {
     id: 3,
-    title: 'Historic Building Renovation',
-    description: 'Careful restoration of a century-old structure while preserving its architectural heritage.',
-    tags: ['Renovation', 'Historic', 'Restoration'],
-    area: '8,500 sq ft',
+    title: t('home.projects.renovation.title'),
+    description: t('home.projects.renovation.description'),
+    tags: [t('home.projects.renovation.tags.renovation'), t('home.projects.renovation.tags.historic'), t('home.projects.renovation.tags.restoration')],
+    area: t('home.projects.renovation.area'),
     completion: '2023'
   }
 ]

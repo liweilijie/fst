@@ -5,27 +5,30 @@
         <div class="max-w-4xl mx-auto text-center space-y-8">
           <!-- Experience Badge -->
           <div class="inline-flex items-center px-4 py-2 bg-white/10 backdrop-blur-sm rounded-full border border-white/20">
-            <span class="text-sm font-medium text-white/90">25+ Years of Excellence</span>
+            <span class="text-sm font-medium text-white/90">{{ $t('home.hero.experience') }}</span>
           </div>
 
           <!-- Main Headline -->
           <h1 class="heading-xl text-white">
-            Building Your Dreams to Reality
+            {{ $t('home.hero.title') }}
           </h1>
 
           <!-- Description -->
           <p class="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
-            From custom homes to commercial spaces, Brikly delivers quality construction solutions across Austin, Texas — on time, on budget, and built to last.
+            {{ $t('home.hero.description') }}
           </p>
 
           <!-- CTA Buttons -->
           <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <button class="btn-primary text-lg px-8 py-4">
-              Enquire Now
+              {{ $t('home.hero.enquireNow') }}
             </button>
-            <button class="btn-outline text-lg px-8 py-4 border-white text-white hover:bg-white hover:text-brand-dark">
-              View Our Work
-            </button>
+            <NuxtLink 
+              :to="localePath('/projects')" 
+              class="btn-outline text-lg px-8 py-4 border-white text-white hover:bg-white hover:text-brand-dark"
+            >
+              {{ $t('home.hero.viewOurWork') }}
+            </NuxtLink>
           </div>
         </div>
       </div>
@@ -38,7 +41,8 @@
 </template>
 
 <script setup>
-// Hero section component
+// Get i18n composables
+const localePath = useLocalePath()
 </script>
 
 <style scoped>

@@ -1,0 +1,171 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "blogs": "Blogs",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Our Latest Insights",
+    "subtitle": "Discover construction tips, industry trends, and project insights from our expert team"
+  },
+  "blog": {
+    "hero": {
+      "title": "Our Latest Insights",
+      "subtitle": "Discover construction tips, industry trends, and project insights from our expert team"
+    },
+    "loading": "Loading articles from WordPress...",
+    "error": "Something went wrong",
+    "tryAgain": "Try Again",
+    "readMore": "Read More",
+    "noArticles": "No articles found",
+    "noArticlesDesc": "Check back later for new content!",
+    "backToBlogs": "Back to Blogs",
+    "by": "by",
+    "loadingArticle": "Loading article...",
+    "errorLoading": "Error loading article",
+    "articleNotFound": "Article not found",
+    "articleNotFoundDesc": "The article you're looking for doesn't exist."
+  },
+  "footer": {
+    "companyDesc": "Building excellence in construction across Austin, Texas. Quality, reliability, and innovation in every project.",
+    "services": "Services",
+    "customHomes": "Custom Homes",
+    "commercialBuildings": "Commercial Buildings",
+    "renovations": "Renovations",
+    "projectManagement": "Project Management",
+    "consulting": "Consulting",
+    "resources": "Resources",
+    "blog": "Blog",
+    "careers": "Careers",
+    "testimonials": "Testimonials",
+    "faq": "FAQ",
+    "privacyPolicy": "Privacy Policy",
+    "contact": "Contact",
+    "copyright": "© 2024 Brikly Construction. All rights reserved.",
+    "termsOfService": "Terms of Service"
+  },
+  "common": {
+    "getInTouch": "Get in Touch",
+    "enquireNow": "Enquire Now"
+  },
+  "home": {
+    "hero": {
+      "experience": "25+ Years of Excellence",
+      "title": "Building Your Dreams to Reality",
+      "description": "From custom homes to commercial spaces, Brikly delivers quality construction solutions across Austin, Texas — on time, on budget, and built to last.",
+      "enquireNow": "Enquire Now",
+      "viewOurWork": "View Our Work"
+    },
+    "features": {
+      "onTime": {
+        "title": "On Time",
+        "description": "We respect your time with planning and predictable project timelines."
+      },
+      "isoCertified": {
+        "title": "ISO Certified",
+        "description": "We maintain the highest standards of quality and safety in all our projects."
+      },
+      "qualityMaterials": {
+        "title": "Quality Materials",
+        "description": "We use trusted brands and durable materials suited for Texas conditions."
+      }
+    },
+    "services": {
+      "title": "Our Full-Spectrum Construction Services",
+      "description": "From residential to commercial, we provide comprehensive construction solutions tailored to your needs.",
+      "residential": {
+        "title": "Residential Construction",
+        "description": "Custom-built homes designed with care, quality, and Austin's unique character in mind."
+      },
+      "commercial": {
+        "title": "Commercial Buildings",
+        "description": "Smart, scalable commercial spaces that support growth and reflect your business values."
+      },
+      "renovation": {
+        "title": "Renovation & Remodeling",
+        "description": "Transform existing spaces with modern upgrades, improved function, and fresh appeal."
+      }
+    },
+    "projects": {
+      "title": "Built to Last. Designed to Inspire.",
+      "description": "From high-end homes to modern office spaces, each Brikly project is a reflection of quality, detail, and dedication.",
+      "viewAll": "View All Projects",
+      "office": {
+        "title": "Modern Downtown Office Complex",
+        "description": "A state-of-the-art commercial building featuring sustainable design and smart technology integration.",
+        "tags": {
+          "commercial": "Commercial",
+          "office": "Office",
+          "modern": "Modern"
+        },
+        "area": "25,000 sq ft"
+      },
+      "home": {
+        "title": "Luxury Custom Home",
+        "description": "Elegant residential construction with premium finishes and energy-efficient systems.",
+        "tags": {
+          "residential": "Residential",
+          "custom": "Custom",
+          "luxury": "Luxury"
+        },
+        "area": "4,200 sq ft"
+      },
+      "renovation": {
+        "title": "Historic Building Renovation",
+        "description": "Careful restoration of a century-old structure while preserving its architectural heritage.",
+        "tags": {
+          "renovation": "Renovation",
+          "historic": "Historic",
+          "restoration": "Restoration"
+        },
+        "area": "8,500 sq ft"
+      }
+    },
+    "testimonials": {
+      "title": "What Our Clients Say",
+      "description": "Don't just take our word for it. Here's what our satisfied clients have to say about their experience with Brikly.",
+      "martin": {
+        "quote": "It turned our dream home into reality. The attention to detail and craftsmanship were truly outstanding.",
+        "name": "Martin Roberts",
+        "title": "Residential Construction"
+      },
+      "emily": {
+        "quote": "Professional, punctual, and reliable — Brikly delivered our office space on time and beyond expectations.",
+        "name": "Emily Blunt",
+        "title": "Commercial Project"
+      },
+      "sarah": {
+        "quote": "From the first consultation to the final handover, Brikly made the process smooth and stress-free.",
+        "name": "Sarah Johnson",
+        "title": "Renovation"
+      }
+    },
+    "about": {
+      "title": "Trusted Local Construction Partner in Austin.",
+      "description": "At Brikly, we're proud to serve Austin with reliable, high-quality construction services. From custom homes to commercial builds, our local expertise ensures every project is done right. We build with integrity, craftsmanship, and a commitment to your vision.",
+      "stats": {
+        "projects": {
+          "value": "150+",
+          "label": "Projects"
+        },
+        "certifications": {
+          "value": "Licensed & ISO Certified",
+          "label": "Certifications"
+        },
+        "team": {
+          "value": "Experienced Team",
+          "label": "Team"
+        }
+      }
+    }
+  },
+  "cta": {
+    "title": "Let's Build Your Dream Home.",
+    "description": "Whether it's a new build, a remodel, or just an idea — we're here to help bring it to life. Let's talk and explore how Brikly can make it happen.",
+    "enquireNow": "Enquire Now",
+    "scheduleConsultation": "Schedule Consultation"
+  }
+}

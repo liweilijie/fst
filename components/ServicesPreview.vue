@@ -4,10 +4,10 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <h2 class="heading-lg text-brand-dark mb-6">
-          Our Full-Spectrum Construction Services
+          {{ $t('home.services.title') }}
         </h2>
         <p class="text-body text-gray-600 max-w-3xl mx-auto">
-          From residential to commercial, we provide comprehensive construction solutions tailored to your needs.
+          {{ $t('home.services.description') }}
         </p>
       </div>
 
@@ -33,7 +33,7 @@
           
           <!-- CTA Button -->
           <button class="btn-primary w-full">
-            Enquire Now
+            {{ $t('common.enquireNow') }}
           </button>
         </div>
       </div>
@@ -42,20 +42,22 @@
 </template>
 
 <script setup>
+const { t } = useI18n()
+
 const services = [
   {
-    title: 'Residential Construction',
-    description: 'Custom-built homes designed with care, quality, and Austin\'s unique character in mind.',
+    title: t('home.services.residential.title'),
+    description: t('home.services.residential.description'),
     icon: 'HomeIcon'
   },
   {
-    title: 'Commercial Buildings',
-    description: 'Smart, scalable commercial spaces that support growth and reflect your business values.',
+    title: t('home.services.commercial.title'),
+    description: t('home.services.commercial.description'),
     icon: 'BuildingIcon'
   },
   {
-    title: 'Renovation & Remodeling',
-    description: 'Transform existing spaces with modern upgrades, improved function, and fresh appeal.',
+    title: t('home.services.renovation.title'),
+    description: t('home.services.renovation.description'),
     icon: 'WrenchIcon'
   }
 ]

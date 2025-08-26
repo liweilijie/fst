@@ -26,20 +26,22 @@
 </template>
 
 <script setup>
+const { t } = useI18n()
+
 const features = [
   {
-    title: 'On Time',
-    description: 'We respect your time with planning and predictable project timelines.',
+    title: t('home.features.onTime.title'),
+    description: t('home.features.onTime.description'),
     icon: 'ClockIcon'
   },
   {
-    title: 'ISO Certified',
-    description: 'We maintain the highest standards of quality and safety in all our projects.',
+    title: t('home.features.isoCertified.title'),
+    description: t('home.features.isoCertified.description'),
     icon: 'ShieldCheckIcon'
   },
   {
-    title: 'Quality Materials',
-    description: 'We use trusted brands and durable materials suited for Texas conditions.',
+    title: t('home.features.qualityMaterials.title'),
+    description: t('home.features.qualityMaterials.description'),
     icon: 'CubeIcon'
   }
 ]

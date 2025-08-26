@@ -13,16 +13,16 @@
           
           <!-- Navigation -->
           <nav class="hidden md:flex items-center space-x-8">
-            <NuxtLink to="/" class="text-white hover:text-accent-button transition-colors duration-200 font-medium">Home</NuxtLink>
-            <NuxtLink to="/about" class="text-white hover:text-accent-button transition-colors duration-200 font-medium">About</NuxtLink>
-            <NuxtLink to="/services" class="text-white hover:text-accent-button transition-colors duration-200 font-medium">Services</NuxtLink>
-            <NuxtLink to="/projects" class="text-white hover:text-accent-button transition-colors duration-200 font-medium">Projects</NuxtLink>
-            <NuxtLink to="/blogs" class="text-accent-button border-b-2 border-accent-button pb-1 text-white hover:text-accent-button transition-colors duration-200 font-medium">Blogs</NuxtLink>
-            <NuxtLink to="/contact" class="text-white hover:text-accent-button transition-colors duration-200 font-medium">Contact</NuxtLink>
+            <NuxtLink :to="localePath('/')" class="text-white hover:text-accent-button transition-colors duration-200 font-medium">{{ $t('nav.home') }}</NuxtLink>
+            <NuxtLink :to="localePath('/about')" class="text-white hover:text-accent-button transition-colors duration-200 font-medium">{{ $t('nav.about') }}</NuxtLink>
+            <NuxtLink :to="localePath('/services')" class="text-white hover:text-accent-button transition-colors duration-200 font-medium">{{ $t('nav.services') }}</NuxtLink>
+            <NuxtLink :to="localePath('/projects')" class="text-white hover:text-accent-button transition-colors duration-200 font-medium">{{ $t('nav.projects') }}</NuxtLink>
+            <NuxtLink :to="localePath('/blogs')" class="text-accent-button border-b-2 border-accent-button pb-1 text-white hover:text-accent-button transition-colors duration-200 font-medium">{{ $t('nav.blogs') }}</NuxtLink>
+            <NuxtLink :to="localePath('/contact')" class="text-white hover:text-accent-button transition-colors duration-200 font-medium">{{ $t('nav.contact') }}</NuxtLink>
           </nav>
           
           <!-- CTA Button -->
-          <button class="btn-primary hidden md:inline-flex">Get in Touch</button>
+          <button class="btn-primary hidden md:inline-flex">{{ $t('common.getInTouch') }}</button>
           
           <!-- Mobile Menu Button -->
           <button class="md:hidden text-white hover:text-accent-button transition-colors duration-200">
@@ -42,7 +42,7 @@
     <div v-if="pending" class="flex items-center justify-center py-20">
       <div class="text-center">
         <div class="inline-block animate-spin rounded-full h-16 w-16 border-4 border-blue-600 border-t-transparent"></div>
-        <p class="mt-4 text-gray-600">Loading article...</p>
+        <p class="mt-4 text-gray-600">{{ $t('blog.loadingArticle') }}</p>
       </div>
     </div>
 
@@ -50,9 +50,9 @@
     <div v-else-if="error" class="flex items-center justify-center py-20">
       <div class="text-center">
         <div class="text-red-500 text-6xl mb-4">⚠️</div>
-        <h3 class="text-xl font-semibold text-gray-800 mb-2">Error loading article</h3>
+        <h3 class="text-xl font-semibold text-gray-800 mb-2">{{ $t('blog.errorLoading') }}</h3>
         <p class="text-gray-600 mb-4">{{ error.message }}</p>
-        <NuxtLink to="/blogs" class="btn-primary">Back to Blogs</NuxtLink>
+        <NuxtLink :to="localePath('/blogs')" class="btn-primary">{{ $t('blog.backToBlogs') }}</NuxtLink>
       </div>
     </div>
 
@@ -60,11 +60,11 @@
     <div v-else-if="post" class="container-custom py-12">
       <div class="max-w-4xl mx-auto">
         <!-- Back Button -->
-        <NuxtLink to="/blogs" class="inline-flex items-center text-blue-600 hover:text-blue-800 mb-8">
+        <NuxtLink :to="localePath('/blogs')" class="inline-flex items-center text-blue-600 hover:text-blue-800 mb-8">
           <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
           </svg>
-          Back to Blogs
+          {{ $t('blog.backToBlogs') }}
         </NuxtLink>
 
         <!-- Article Header -->
@@ -72,7 +72,7 @@
           <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">{{ post.title }}</h1>
           <div class="flex items-center text-gray-600 mb-6">
             <span class="mr-6">{{ formatDate(post.date) }}</span>
-            <span v-if="getAuthorName(post.author)">by {{ getAuthorName(post.author) }}</span>
+            <span v-if="getAuthorName(post.author)">{{ $t('blog.by') }} {{ getAuthorName(post.author) }}</span>
           </div>
         </header>
 
@@ -93,9 +93,9 @@
     <div v-else class="flex items-center justify-center py-20">
       <div class="text-center">
         <div class="text-gray-400 text-6xl mb-4">📝</div>
-        <h3 class="text-xl font-semibold text-gray-800 mb-2">Article not found</h3>
-        <p class="text-gray-600 mb-4">The article you're looking for doesn't exist.</p>
-        <NuxtLink to="/blogs" class="btn-primary">Back to Blogs</NuxtLink>
+        <h3 class="text-xl font-semibold text-gray-800 mb-2">{{ $t('blog.articleNotFound') }}</h3>
+        <p class="text-gray-600 mb-4">{{ $t('blog.articleNotFoundDesc') }}</p>
+        <NuxtLink :to="localePath('/blogs')" class="btn-primary">{{ $t('blog.backToBlogs') }}</NuxtLink>
       </div>
     </div>
     </main>
@@ -111,22 +111,22 @@
                 <img src="/images/logo.svg" alt="Brikly Construction" class="h-8 w-auto">
               </NuxtLink>
             </div>
-            <p class="text-gray-300 leading-relaxed">Building excellence in construction across Austin, Texas. Quality, reliability, and innovation in every project.</p>
+            <p class="text-gray-300 leading-relaxed">{{ $t('footer.companyDesc') }}</p>
           </div>
           
           <!-- Services -->
           <div class="space-y-4">
-            <h3 class="text-lg font-semibold">Services</h3>
+            <h3 class="text-lg font-semibold">{{ $t('footer.services') }}</h3>
             <ul class="space-y-2 text-gray-300">
-              <li><NuxtLink to="/services" class="hover:text-accent-button transition-colors">Custom Homes</NuxtLink></li>
-              <li><NuxtLink to="/services" class="hover:text-accent-button transition-colors">Commercial Buildings</NuxtLink></li>
-              <li><NuxtLink to="/services" class="hover:text-accent-button transition-colors">Renovations</NuxtLink></li>
+              <li><NuxtLink :to="localePath('/services')" class="hover:text-accent-button transition-colors">{{ $t('footer.customHomes') }}</NuxtLink></li>
+              <li><NuxtLink :to="localePath('/services')" class="hover:text-accent-button transition-colors">{{ $t('footer.commercialBuildings') }}</NuxtLink></li>
+              <li><NuxtLink :to="localePath('/services')" class="hover:text-accent-button transition-colors">{{ $t('footer.renovations') }}</NuxtLink></li>
             </ul>
           </div>
           
           <!-- Contact -->
           <div class="space-y-4">
-            <h3 class="text-lg font-semibold">Contact</h3>
+            <h3 class="text-lg font-semibold">{{ $t('footer.contact') }}</h3>
             <div class="space-y-3 text-gray-300">
               <div class="flex items-center space-x-3">
                 <svg class="w-5 h-5 text-accent-button flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -147,7 +147,7 @@
         <!-- Bottom Bar -->
         <div class="border-t border-white/10 py-6 mt-8">
           <div class="text-center">
-            <p class="text-gray-400 text-sm">© 2024 Brikly Construction. All rights reserved.</p>
+            <p class="text-gray-400 text-sm">{{ $t('footer.copyright') }}</p>
           </div>
         </div>
       </div>
@@ -160,6 +160,9 @@
 definePageMeta({
   layout: false
 })
+
+// Get i18n composables
+const localePath = useLocalePath()
 
 console.log('🔍 blog-[slug].vue script setup started')
 

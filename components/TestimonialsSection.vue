@@ -4,10 +4,10 @@
       <!-- Section Header -->
       <div class="text-center mb-16">
         <h2 class="heading-lg text-brand-dark mb-6">
-          What Our Clients Say
+          {{ $t('home.testimonials.title') }}
         </h2>
         <p class="text-body text-gray-600 max-w-3xl mx-auto">
-          Don't just take our word for it. Here's what our satisfied clients have to say about their experience with Brikly.
+          {{ $t('home.testimonials.description') }}
         </p>
       </div>
 
@@ -53,29 +53,31 @@
 </template>
 
 <script setup>
+const { t } = useI18n()
+
 const testimonials = [
   {
     id: 1,
-    quote: "It turned our dream home into reality. The attention to detail and craftsmanship were truly outstanding.",
+    quote: t('home.testimonials.martin.quote'),
     client: {
-      name: "Martin Roberts",
-      title: "Residential Construction"
+      name: t('home.testimonials.martin.name'),
+      title: t('home.testimonials.martin.title')
     }
   },
   {
     id: 2,
-    quote: "Professional, punctual, and reliable — Brikly delivered our office space on time and beyond expectations.",
+    quote: t('home.testimonials.emily.quote'),
     client: {
-      name: "Emily Blunt",
-      title: "Commercial Project"
+      name: t('home.testimonials.emily.name'),
+      title: t('home.testimonials.emily.title')
     }
   },
   {
     id: 3,
-    quote: "From the first consultation to the final handover, Brikly made the process smooth and stress-free.",
+    quote: t('home.testimonials.sarah.quote'),
     client: {
-      name: "Sarah Johnson",
-      title: "Renovation"
+      name: t('home.testimonials.sarah.name'),
+      title: t('home.testimonials.sarah.title')
     }
   }
 ]

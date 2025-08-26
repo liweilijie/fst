@@ -5,10 +5,10 @@
         <!-- Content -->
         <div class="space-y-6">
           <h2 class="heading-lg text-brand-dark">
-            Trusted Local Construction Partner in Austin.
+            {{ $t('home.about.title') }}
           </h2>
           <p class="text-body text-gray-600">
-            At Brikly, we're proud to serve Austin with reliable, high-quality construction services. From custom homes to commercial builds, our local expertise ensures every project is done right. We build with integrity, craftsmanship, and a commitment to your vision.
+            {{ $t('home.about.description') }}
           </p>
           
           <!-- Stats -->
@@ -54,9 +54,11 @@
 </template>
 
 <script setup>
+const { t } = useI18n()
+
 const stats = [
-  { value: '150+', label: 'Projects' },
-  { value: 'Licensed & ISO Certified', label: 'Certifications' },
-  { value: 'Experienced Team', label: 'Team' }
+  { value: t('home.about.stats.projects.value'), label: t('home.about.stats.projects.label') },
+  { value: t('home.about.stats.certifications.value'), label: t('home.about.stats.certifications.label') },
+  { value: t('home.about.stats.team.value'), label: t('home.about.stats.team.label') }
 ]
 </script>

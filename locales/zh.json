@@ -1,0 +1,171 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于我们",
+    "services": "服务",
+    "projects": "项目",
+    "blogs": "博客",
+    "contact": "联系我们"
+  },
+  "hero": {
+    "title": "最新见解",
+    "subtitle": "发现建筑技巧、行业趋势和来自我们专家团队的项目见解"
+  },
+  "blog": {
+    "hero": {
+      "title": "最新见解",
+      "subtitle": "发现建筑技巧、行业趋势和来自我们专家团队的项目见解"
+    },
+    "loading": "正在从WordPress加载文章...",
+    "error": "出现了一些问题",
+    "tryAgain": "重试",
+    "readMore": "阅读更多",
+    "noArticles": "未找到文章",
+    "noArticlesDesc": "稍后再来查看新内容！",
+    "backToBlogs": "返回博客",
+    "by": "作者",
+    "loadingArticle": "正在加载文章...",
+    "errorLoading": "加载文章时出错",
+    "articleNotFound": "文章未找到",
+    "articleNotFoundDesc": "您要查找的文章不存在。"
+  },
+  "footer": {
+    "companyDesc": "在德克萨斯州奥斯汀的建筑卓越成就。每个项目都体现质量、可靠性和创新。",
+    "services": "服务",
+    "customHomes": "定制住宅",
+    "commercialBuildings": "商业建筑",
+    "renovations": "翻新",
+    "projectManagement": "项目管理",
+    "consulting": "咨询",
+    "resources": "资源",
+    "blog": "博客",
+    "careers": "职业",
+    "testimonials": "客户评价",
+    "faq": "常见问题",
+    "privacyPolicy": "隐私政策",
+    "contact": "联系",
+    "copyright": "© 2024 Brikly Construction. 保留所有权利。",
+    "termsOfService": "服务条款"
+  },
+  "common": {
+    "getInTouch": "联系我们",
+    "enquireNow": "立即咨询"
+  },
+  "home": {
+    "hero": {
+      "experience": "25+ 年卓越经验",
+      "title": "将您的梦想变为现实",
+      "description": "从定制住宅到商业空间，Brikly 在德克萨斯州奥斯汀提供优质的建筑解决方案 — 按时、按预算、经久耐用。",
+      "enquireNow": "立即咨询",
+      "viewOurWork": "查看我们的作品"
+    },
+    "features": {
+      "onTime": {
+        "title": "准时交付",
+        "description": "我们尊重您的时间，通过规划和可预测的项目时间表。"
+      },
+      "isoCertified": {
+        "title": "ISO 认证",
+        "description": "我们在所有项目中保持最高质量和安全标准。"
+      },
+      "qualityMaterials": {
+        "title": "优质材料",
+        "description": "我们使用值得信赖的品牌和适合德克萨斯州条件的耐用材料。"
+      }
+    },
+    "services": {
+      "title": "我们的全方位建筑服务",
+      "description": "从住宅到商业，我们提供量身定制的综合建筑解决方案。",
+      "residential": {
+        "title": "住宅建筑",
+        "description": "精心设计的定制住宅，体现关怀、质量和奥斯汀的独特特色。"
+      },
+      "commercial": {
+        "title": "商业建筑",
+        "description": "智能、可扩展的商业空间，支持增长并反映您的商业价值观。"
+      },
+      "renovation": {
+        "title": "翻新和改造",
+        "description": "通过现代化升级、改进功能和新鲜吸引力来改造现有空间。"
+      }
+    },
+    "projects": {
+      "title": "经久耐用，设计启发。",
+      "description": "从高端住宅到现代办公空间，每个 Brikly 项目都体现了质量、细节和奉献精神。",
+      "viewAll": "查看所有项目",
+      "office": {
+        "title": "现代市中心办公综合体",
+        "description": "最先进的商业建筑，具有可持续设计和智能技术集成。",
+        "tags": {
+          "commercial": "商业",
+          "office": "办公",
+          "modern": "现代"
+        },
+        "area": "25,000 平方英尺"
+      },
+      "home": {
+        "title": "豪华定制住宅",
+        "description": "优雅的住宅建筑，具有优质饰面和节能系统。",
+        "tags": {
+          "residential": "住宅",
+          "custom": "定制",
+          "luxury": "豪华"
+        },
+        "area": "4,200 平方英尺"
+      },
+      "renovation": {
+        "title": "历史建筑翻新",
+        "description": "仔细修复百年建筑，同时保护其建筑遗产。",
+        "tags": {
+          "renovation": "翻新",
+          "historic": "历史",
+          "restoration": "修复"
+        },
+        "area": "8,500 平方英尺"
+      }
+    },
+    "testimonials": {
+      "title": "客户评价",
+      "description": "不要只听我们说。以下是我们的满意客户对 Brikly 体验的评价。",
+      "martin": {
+        "quote": "它将我们的梦想之家变为现实。对细节和工艺的关注确实非常出色。",
+        "name": "马丁·罗伯茨",
+        "title": "住宅建筑"
+      },
+      "emily": {
+        "quote": "专业、准时、可靠 — Brikly 按时交付了我们的办公空间，超出了预期。",
+        "name": "艾米丽·布伦特",
+        "title": "商业项目"
+      },
+      "sarah": {
+        "quote": "从第一次咨询到最终交付，Brikly 使整个过程变得顺利且无压力。",
+        "name": "莎拉·约翰逊",
+        "title": "翻新"
+      }
+    },
+    "about": {
+      "title": "奥斯汀值得信赖的本地建筑合作伙伴。",
+      "description": "在 Brikly，我们很自豪能为奥斯汀提供可靠、高质量的建筑服务。从定制住宅到商业建筑，我们的本地专业知识确保每个项目都做得对。我们以诚信、工艺和对您愿景的承诺来建造。",
+      "stats": {
+        "projects": {
+          "value": "150+",
+          "label": "项目"
+        },
+        "certifications": {
+          "value": "持牌和 ISO 认证",
+          "label": "认证"
+        },
+        "team": {
+          "value": "经验丰富的团队",
+          "label": "团队"
+        }
+      }
+    }
+  },
+  "cta": {
+    "title": "让我们建造您的梦想之家。",
+    "description": "无论是新建、改造，还是只是一个想法 — 我们都在这里帮助它实现。让我们谈谈，探索 Brikly 如何实现它。",
+    "enquireNow": "立即咨询",
+    "scheduleConsultation": "安排咨询"
+  }
+}
