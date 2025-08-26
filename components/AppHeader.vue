@@ -44,6 +44,13 @@
             Projects
           </NuxtLink>
           <NuxtLink 
+            to="/blogs" 
+            class="text-white hover:text-accent-button transition-colors duration-200 font-medium"
+            active-class="text-accent-button border-b-2 border-accent-button pb-1"
+          >
+            Blogs
+          </NuxtLink>
+          <NuxtLink 
             to="/contact" 
             class="text-white hover:text-accent-button transition-colors duration-200 font-medium"
             active-class="text-accent-button border-b-2 border-accent-button pb-1"
@@ -105,6 +112,14 @@
             @click="isMobileMenuOpen = false"
           >
             Projects
+          </NuxtLink>
+          <NuxtLink 
+            to="/blogs" 
+            class="block text-white hover:text-accent-button transition-colors duration-200 font-medium py-2"
+            active-class="text-accent-button"
+            @click="isMobileMenuOpen = false"
+          >
+            Blogs
           </NuxtLink>
           <NuxtLink 
             to="/contact" 
