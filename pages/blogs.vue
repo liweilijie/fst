@@ -99,15 +99,18 @@
 <script setup>
 // Set page meta
 useHead({
-  title: 'Blogs - Brikly Construction',
+  title: () => `${$t('blog.hero.title')} - Brikly Construction`,
   meta: [
-    { name: 'description', content: 'Read our latest construction insights, tips, and industry trends.' }
+    { name: 'description', content: () => $t('blog.hero.subtitle') }
   ]
 })
 
 // Use WordPress composables
 console.log('🚀 blogs.vue script setup started')
 const { formatDate, getExcerpt, getFeaturedImage, getAuthorName, getCategoriesString } = useWordPressUtils()
+
+// Get i18n composables
+const { locale } = useI18n()
 
 // Fetch posts directly from WordPress
 const data = ref(null)
@@ -119,6 +122,7 @@ const fetchData = async () => {
     pending.value = true
     error.value = null
     console.log('📥 Fetching posts directly from WordPress...')
+    console.log('🌐 Current language:', locale.value)
     
     const response = await fetch('http://theodore.test/graphql', {
       method: 'POST',
@@ -127,8 +131,8 @@ const fetchData = async () => {
       },
       body: JSON.stringify({
         query: `
-          query GetPosts {
-            posts(first: 10) {
+          query GetPosts($language: LanguageCodeFilterEnum) {
+            posts(first: 10, where: { language: $language }) {
               nodes {
                 id
                 title
@@ -149,7 +153,10 @@ const fetchData = async () => {
               }
             }
           }
-        `
+        `,
+        variables: {
+          language: locale.value === 'zh' ? 'ZH' : 'EN'
+        }
       })
     })
     
@@ -159,6 +166,8 @@ const fetchData = async () => {
     
     const result = await response.json()
     console.log('✅ WordPress response:', result)
+    console.log('🌐 Requested language:', locale.value === 'zh' ? 'ZH' : 'EN')
+    console.log('📊 Posts count:', result.data?.posts?.nodes?.length || 0)
     
     if (result.errors) {
       throw new Error(`GraphQL errors: ${result.errors.map(e => e.message).join(', ')}`)
@@ -176,6 +185,15 @@ const fetchData = async () => {
 // Fetch on mount
 onMounted(() => {
   fetchData()
+})
+
+// Watch for language changes and reload posts
+watch(locale, (newLocale, oldLocale) => {
+  console.log('🔄 Language changed from', oldLocale, 'to', newLocale)
+  if (newLocale !== oldLocale) {
+    console.log('🔄 Reloading posts for new language:', newLocale)
+    fetchData()
+  }
 })
 
 // Extract posts from response
